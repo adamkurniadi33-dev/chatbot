@@ -1,0 +1,74 @@
+{
+  "intents": [
+    {
+      "tag": "salam",
+      "patterns": ["nuwunsewu", "kulo nuwun", "permisi", "Sugeng enjing", "Sugeng siang", "Sugeng Sonten", "Sugeng ndalu", "Sugeng Rawuh"],
+      "responses": ["Sugeng rawuh, Sumangga kula ngenalken, kula Jawara AI.\nPunapa wonten ingkang saged kula bantu, Kula saged mbiyantu panjenengan sinau basa Jawa krama.\n Panjenengan namung perlu nyerat Punapa ingkang dipunmaksud kaliyan basa Jawa krama !"]
+    },
+    {
+      "tag": "nama",
+      "patterns": ["Jenengmu sapa?", "jenengmu sopo?", "sopo jenengmu?", "sapa jenengmu?", "jenengmu sopo ?", "jeneng?", "nama", "nama mu siapa?", "siapa nama kamu?", "kamu siapa namanya", "Asmanipun panjengan sinten ?", "Sinten asmanipun panjengnan?", "Asmanipun sinten?", "Nyuwun pirsa, asmanipun panjenengan sinten?" ],
+      "responses": ["Jenengku Jawara AI, salam kenal nggih,  Kula saged mbiyantu panjenengan sinau basa Jawa krama.\nPanjenengan namung prelu nyerat Punapa ingkang dipunmaksud kaliyan basa Jawa krama !", "Jenengku Jawara AI, Kula saged mbiyantu panjenengan sinau basa Jawa krama.\nPanjenengan namung perlu nyerat Punapa ingkang dipunmaksud kaliyan basa Jawa krama!", "Asma kula Jawara AI, Kula saged mbiyantu panjenengan sinau basa Jawa krama. Panjenengan namung perlu nyerat Punapa ingkang dipunmaksud kaliyan basa Jawa krama !!"]
+    },
+      {
+      "tag": "krama",
+      "patterns": ["Punapa ingkang dipunmaksud kaliyan basa Jawa krama?"],
+      "responses": ["Inggih, menika katerangan cekak ngenani basa Jawa krama. Krama menika ragam basa Jawa ingkang alus saha sopan, dipun-ginakaken kanggé:\nTiang ingkang langkung sepuh,\ntiang ingkang dipun-hurmati (kados guru, tamu, utawi atasan),\nkahanan resmi utawi formal.\nBasa krama nggambaraken unggah-ungguh utawi tata krama tiyang Jawi. Salajengipun ngenani tataran basa krama.\nSumangga nyerat Basa Jawa punika gadhah tataran punapa kemawon!"]
+    },
+    {
+      "tag": "tingkatan_basa_krama",
+      "patterns": ["Basa Jawa punika gadhah tataran punapa kemawon?"],
+      "responses": ["Krama Lugu---->sopan umum\nKrama Inggil---->sopan tinggi\nKrama Madya---->sopan sedang\nSelajengipun ngenani struktur dhasar basa Jawa krama, sumangga nyerat struktur dhasaripun! "]
+    },
+    {
+      "tag": "struktur_dasar_krama",
+      "patterns": ["struktur dhasaripun", "struktur dasar krama", "apa itu struktur dasar krama?", "jelaskan struktur dasar krama", "sebutkan struktur dasar krama"],
+      "responses": ["Struktur dhasaring ukara punika kalebet:\n1. Kalimat sederhana (Kalimat prasaja)\n2. Kata kerja (Kata kriya)\n3. Kata benda (Kata aran)\n4. Kata ganti (Kata gantos)\n5. Kata tanya (Kata pitaken).\n Salajengipun badhe dipunrembag tembung gantos tiyang (kata ganti), sumangga nyerat ternagna tembung gantos tiyang!"]
+    },
+    {
+      "tag": "Tembung_gantos_tiyang_krama",
+      "patterns": ["coba tembung gantos tiyang?", "tembung gantos tiyang", "saya mau belajar tembung gantos tiyang!", "aku mau belajar tembung gantos tiyang", "apa tembung gantos tiyang?", "kata ganti orang dalam bahasa krama?", "jelaskan tembung gantos tiyang!", "terangna tembung gantos tiyang!", "sebutno tembung gantos tiyang!", "tuliskan tembung gantos tiyang!", "kata ganti orang krama"],
+      "responses": ["Tembung gantos tiyang (kata ganti) menika tembung ingkang dipun-ginakaken kanggé ngganti tembung sing kaya, misal: aku, kamu, dia, kita, kalian.\nContoh:\nAku arep sinau basa Jawa krama.\nKulo arep sinau basa Jawa krama.", "1. saya=kula\n kamu=panjenengan\n2. dia=panjenenganipun\n3. kita=kita/sampeyan\n4. kalian=panjenengan sedaya\n5. mereka=panjenenganipun sedaya\nContoh:\nMangga panjenengan lenggah rumiyin. (silakan Anda duduk dulu).\nKula maca buku basa Jawa krama. (Saya membaca buku bahasa Jawa Krama).\nPanjenengan saged mirsani papan punika (Anda dapat melihat tempat ini).\nPiyambakipun miyos saking griya ing enjing dinten. (Beliau keluar dari rumah pagi hari).\nKula badhe sowan dhateng eyang. (saya akan berkunjung kepada kakek).\nPanjenengan sampun nampi pawartos menika? (Apakah Anda sudah menerima kabar itu?).\nSapunika badhe dipunrembag ngenani tembung kriya (kata kerja) krama, sumangga panjenengan nyerat kula kepengin sinau ngenani tembung kriya krama!"]
+    },
+    {
+      "tag": "Tembung_kriya_krama",
+      "patterns": ["kula kepengin sinau ngenani tembung kriya krama?", "apa saja tembung kriya krama?", "saya mau belajar tembung kriya krama!", "aku mau belajar tembung kriya krama", "terangno tembung kriya krama!", "sebutno tembung kriya krama!", "tuliskan tembung kriya krama!"],
+      "responses": ["Tembung kriya (kata kerja) Krama menika tembung ingkang dipun-ginakaken kanggé nerangaken tindakan utawi lampah.\nContoh:\n Mangan (makan) = Neda\nTuru (tidur) = Sare\nMlaku (berjalan) = Lunga\nTulis (menulis) = Nyerat\nWaca (membaca) = Maos\ncontoh:\nKula badhe sinau basa jawa krama. (Aku akan belajar bahasa jawa krama)\nPanjenengan rawuh ing sekolah. (Kamu datang ke sekolah)\nBapak Guru maringi piwulang. (Bapak Guru memberikan pelajaran)\nIbu tindak dhateng pasar. (Ibu pergi ke pasar)\nKula badhe dhahar. (Saya akan makan. Salajengipun badhe sinau ngenani tembung aran (kata benda)\nSumangga panjenengan nyerat katrangen ngenani tembung aran krama!"]
+    },
+    {
+      "tag": "tembung_aran_umum_krama",
+      "patterns": ["katrangan ngenani tembung aran krama", "kata benda krama?", "contoh kata kerja krama?", "tembung aran?", "contoh tembung aran?", "tembung aran krama?"],
+      "responses": ["Tembung Aran (kata benda) Dhasar Krama menika tembung ingkang dipun-ginakaken kanggé nerangaken tiyang, papan, utawi prekawis.\nContoh:\nRumah = Griya\nSekolah = Paosan\nBuku = Serat\nMakanan = Panganan\nAir = Tirta\ncontoh:\nBuku punika kagungan kula. (Buku itu milik saya)\nSekolah punika papan sinau para siswo. (Sekolah adalah tempat belajar para siswa)\nMeja punika dipun-ginakaken kangge nyerat. (Meja itu digunakan untuk menulis)\nOmahipun Simbah mapan wonten deso. (Rumah Kakek/Nenek berapa di Desa)\nKanca kula kathah sinau wonten perpustakaan. (Teman saya sering belajar di Perpustakaan)\nKula ugi saged meringi conto tembung pitaken (kata tanya) krama\nMangga panjenengan nyerat Jlentrehna ngenani tembung pitaken krama!"]
+    },
+    {
+      "tag": "tembung_pitaken_krama",
+      "patterns": ["Jlentrehna ngenani tembung pitaken krama","tembung pitaken krama?", "contoh tembung pitaken krama?", "apa itu tembung pitaken krama?", "jelaskan tembung pitaken krama", "terangno tembung pitaken krama", "sebutno tembung pitaken krama", "tuliskan tembung pitaken krama"],
+      "responses": ["Tembung pitaken (kata tanya) biasanipun dipun-ginakaken ing ukara pitaken (kalimat tanya). Kanthi ancas supados pikantuk wangsulan, katrangan, utawi informasi. Tuladha tembung pitaken basa jawa krama.\n1. Sinten--> siapa (contoh: sinten asmanipun panjengan? = siapa nama kamu?)\n2. Punapa--> apa (contoh: punapa panjenengan badhe dhahar?  (Apakah Anda akan makan?)\n3. Kapan--> kaping pira (contoh: kaping pira panjenengan tindak dhateng pasar? = kapan Anda pergi ke pasar?)\n4. Ing pundi--> di mana (contoh: ing pundi papan sinau panjenengan? = di mana tempat belajar Anda?)\n5. Kados pundi--> bagaimana (contoh: kados pundi caranipun sinau basa jawa krama? = bagaimana cara belajar bahasa jawa krama?)\n6. Napa--> mengapa (contoh: napa panjenengan sinau basa jawa krama? = mengapa Anda belajar bahasa jawa krama?)\n7. Pinten--> berapa (contoh: pinten yuswa panjenengan? = berapa umur Anda?)\nSelajengipun, punapa ingkang saged kula bantu malih?, sumangga panjenengan nyerat punapa ingkang dipun-betahaken!"]
+    },
+    {
+      "tag": "aktivitas_sekolah",
+      "patterns": ["kegiatan wonten sekolah punapa kemawon?",
+      "panjenengan sekolah nopo?",
+      "sedaya siswa tindak punapa wonten sekolah?",
+      "kegiatan sinau wonten sekolah",
+      "apa kegiatan di sekolah?"],
+      "responses":["Kegiatan wonten sekolah antawipun sinau wonten kelas, mirengken piwulang saking guru, nglampahi tugas, saha tumut kegiatan ekstrakurikuler."]
+    },
+    {
+      "tag": "aktivitas_rumah",
+      "patterns": ["kegiatan wonten griya punapa kemawon?",
+      "panjenengan wonten griya nopo?",
+      "sedaya tiyang tindak punapa wonten griya?",
+      "kegiatan wonten griya",
+      "apa kegiatan di rumah?"],
+      "responses":["Kegiatan wonten griya antawipun dhahar, sare, sinau, nonton televisi, lan mbantu tiyang sepuh."]
+    },
+    {
+      "tag": "terjemahan",
+      "patterns": ["Halo, saya butuh bantuan menerjemahkan.", "Bisa tolong terjemahkan: \"Saya ingin pergi ke pasar untuk membeli buah-buahan segar\" ke Krama Inggil?"],
+      "responses": ["Sugeng rawuh! Pripun kabaripun? 👋\n\nTentu, monggo. Apa yang ingin diterjemahkan hari ini? Saya siap membantu Anda menerjemahkan Bahasa Indonesia ke Bahasa Jawa (Ngoko/Krama) atau sebaliknya."]
+    }
+
+
+  ]
+}

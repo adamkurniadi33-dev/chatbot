@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DEN MAS - Digital Encyclopedia & Network Multimedia Assistant of Surakarta. Pemandu Wisata Digital Solo.">
+    <meta name="keywords" content="Solo, Surakarta, budaya, wisata, kuliner, chatbot, KRENOVA">
+    <meta name="author" content="Tim DEN MAS">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="{% block og_title %}DEN MAS - Pemandu Wisata Digital Solo{% endblock %}">
+    <meta property="og:description" content="Digital Encyclopedia & Network Multimedia Assistant of Surakarta">
+    <meta property="og:type" content="website">
+    
+    <title>{% block title %}DEN MAS{% endblock %} | Pemandu Wisata Digital Solo</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#32d411",
+                        "primary-dark": "#28ad0e",
+                        "header-green": "#0b4d2a",
+                        "batik-brown": "#8B4513",
+                        "cream": "#ece5dd",
+                        "warm-beige": "#d4a574",
+                        "gold-accent": "#c9a227",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#132210",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: { 
+                        "DEFAULT": "0.5rem", 
+                        "lg": "1rem", 
+                        "xl": "1.5rem", 
+                        "full": "9999px" 
+                    },
+                },
+            },
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <link href="/static/custom.css" rel="stylesheet">
+    
+    {% block extra_head %}{% endblock %}
+</head>
+<body class="bg-background-light font-display min-h-screen flex flex-col">
+    <!-- Navigation -->
+    <nav class="bg-header-green text-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <a href="/" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-white text-xl">castle</span>
+                    </div>
+                    <div class="hidden sm:block">
+                        <h1 class="text-lg font-bold leading-tight">DEN MAS</h1>
+                        <p class="text-[10px] text-primary/80 leading-none">Digital Encyclopedia of Surakarta</p>
+                    </div>
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center gap-1">
+                    <a href="/" class="nav-link px-4 py-2 rounded-lg hover:bg-white/10 transition-colors flex items-center gap-2">
+                        <span class="material-symbols-outlined text-lg">home</span>
+                        <span>Beranda</span>
+                    </a>
+                    <a href="/budaya" class="nav-link px-4 py-2 rounded-lg hover:bg-white/10 transition-colors flex items-center gap-2">
+                        <span class="material-symbols-outlined text-lg">temple_buddhist</span>
+                        <span>Budaya</span>
+                    </a>
+                    <a href="/kuliner" class="nav-link px-4 py-2 rounded-lg hover:bg-white/10 transition-colors flex items-center gap-2">
+                        <span class="material-symbols-outlined text-lg">restaurant</span>
+                        <span>Kuliner</span>
+                    </a>
+                    <a href="/wisata" class="nav-link px-4 py-2 rounded-lg hover:bg-white/10 transition-colors flex items-center gap-2">
+                        <span class="material-symbols-outlined text-lg">map</span>
+                        <span>Wisata</span>
+                    </a>
+                    <a href="/chat" class="ml-2 bg-primary hover:bg-primary-dark text-white px-4 py-2 rounded-full transition-colors flex items-center gap-2 font-semibold shadow-lg">
+                        <span class="material-symbols-outlined text-lg">smart_toy</span>
+                        <span>Simbah Bot</span>
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-white/10 transition-colors">
+                    <span class="material-symbols-outlined text-2xl" id="menu-icon">menu</span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-header-green border-t border-white/10">
+            <div class="px-4 py-3 space-y-1">
+                <a href="/" class="block px-4 py-3 rounded-lg hover:bg-white/10 transition-colors flex items-center gap-3">
+                    <span class="material-symbols-outlined">home</span>
+                    <span>Beranda</span>
+                </a>
+                <a href="/budaya" class="block px-4 py-3 rounded-lg hover:bg-white/10 transition-colors flex items-center gap-3">
+                    <span class="material-symbols-outlined">temple_buddhist</span>
+                    <span>Budaya & Kesenian</span>
+                </a>
+                <a href="/kuliner" class="block px-4 py-3 rounded-lg hover:bg-white/10 transition-colors flex items-center gap-3">
+                    <span class="material-symbols-outlined">restaurant</span>
+                    <span>Kuliner Solo</span>
+                </a>
+                <a href="/wisata" class="block px-4 py-3 rounded-lg hover:bg-white/10 transition-colors flex items-center gap-3">
+                    <span class="material-symbols-outlined">map</span>
+                    <span>Wisata Solo</span>
+                </a>
+                <a href="/chat" class="block px-4 py-3 rounded-lg bg-primary hover:bg-primary-dark transition-colors flex items-center gap-3 mt-2">
+                    <span class="material-symbols-outlined">smart_toy</span>
+                    <span class="font-semibold">Chat Simbah Bot</span>
+                </a>
+                <a href="/tentang" class="block px-4 py-3 rounded-lg hover:bg-white/10 transition-colors flex items-center gap-3">
+                    <span class="material-symbols-outlined">info</span>
+                    <span>Tentang</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-header-green text-white mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Brand -->
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                            <span class="material-symbols-outlined text-white">castle</span>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg">DEN MAS</h3>
+                            <p class="text-xs text-primary/80">Digital Encyclopedia of Surakarta</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-white/70">
+                        Digital Encyclopedia & Network Multimedia Assistant of Surakarta. 
+                        Pemandu wisata digital untuk menjelajahi keindahan budaya Solo.
+                    </p>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-semibold mb-4 text-primary">Menu Cepat</h4>
+                    <ul class="space-y-2 text-sm text-white/70">
+                        <li><a href="/budaya" class="hover:text-primary transition-colors">Budaya & Kesenian</a></li>
+                        <li><a href="/kuliner" class="hover:text-primary transition-colors">Kuliner Solo</a></li>
+                        <li><a href="/wisata" class="hover:text-primary transition-colors">Wisata Solo</a></li>
+                        <li><a href="/chat" class="hover:text-primary transition-colors">Simbah Bot</a></li>
+                    </ul>
+                </div>
+                
+                <!-- KRENOVA -->
+                <div>
+                    <h4 class="font-semibold mb-4 text-gold-accent">🏆 KRENOVA Surakarta</h4>
+                    <p class="text-sm text-white/70 mb-2">
+                        Proyek ini dikembangkan untuk ajang Kreativitas dan Inovasi (KRENOVA) Kota Surakarta.
+                    </p>
+                    <div class="flex items-center gap-2 text-xs text-white/50">
+                        <span class="material-symbols-outlined text-sm">calendar_month</span>
+                        <span>2026</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 mt-8 pt-6 text-center text-sm text-white/50">
+                <p>© 2026 DEN MAS - Digital Encyclopedia & Network Multimedia Assistant of Surakarta</p>
+                <p class="mt-1">Dibuat dengan ❤️ untuk melestarikan budaya Solo</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript -->
+    <script src="/static/main.js"></script>
+    {% block extra_scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,153 @@
+{
+    "wisata": [
+        {
+            "id": "keraton-surakarta",
+            "nama": "Keraton Surakarta Hadiningrat",
+            "kategori": "sejarah",
+            "deskripsi": "Keraton Surakarta Hadiningrat atau Keraton Kasunanan adalah istana resmi Kesunanan Surakarta yang didirikan pada tahun 1745. Keraton ini merupakan pusat kebudayaan Jawa dan menyimpan berbagai koleksi pusaka, kereta kencana, dan benda bersejarah lainnya.",
+            "gambar": "/static/images/wisata/keraton.jpg",
+            "video_youtube": "dQw4w9WgXcQ",
+            "alamat": "Jl. Sasono Mulyo, Kedung Lumbu, Pasar Kliwon, Solo",
+            "jam_buka": "08:00 - 14:00 (Tutup Jumat)",
+            "tiket": "Rp 15.000",
+            "maps_link": "https://maps.google.com/?q=Keraton+Surakarta",
+            "rating": 4.6,
+            "fasilitas": [
+                "Parkir",
+                "Toilet",
+                "Pemandu Wisata",
+                "Toko Oleh-oleh"
+            ]
+        },
+        {
+            "id": "mangkunegaran",
+            "nama": "Pura Mangkunegaran",
+            "kategori": "sejarah",
+            "deskripsi": "Pura Mangkunegaran adalah istana resmi Kadipaten Mangkunegaran yang didirikan pada tahun 1757. Istana ini terkenal dengan pendopo terbesarnya di Indonesia dan koleksi benda pusaka, kereta kuda, serta gamelan kuno.",
+            "gambar": "/static/images/wisata/mangkunegaran.jpg",
+            "video_youtube": "dQw4w9WgXcQ",
+            "alamat": "Jl. Ronggowarsito No. 81, Keprabon, Banjarsari, Solo",
+            "jam_buka": "09:00 - 14:00",
+            "tiket": "Rp 20.000",
+            "maps_link": "https://maps.google.com/?q=Pura+Mangkunegaran",
+            "rating": 4.7,
+            "fasilitas": [
+                "Parkir",
+                "Toilet",
+                "Pemandu Wisata",
+                "Museum"
+            ]
+        },
+        {
+            "id": "museum-batik-danar-hadi",
+            "nama": "Museum Batik Danar Hadi",
+            "kategori": "budaya",
+            "deskripsi": "Museum Batik Danar Hadi menyimpan lebih dari 10.000 koleksi kain batik dari berbagai daerah di Indonesia. Museum ini menjadi destinasi wajib bagi pecinta batik dan mereka yang ingin mempelajari sejarah serta teknik pembuatan batik.",
+            "gambar": "/static/images/wisata/museum-batik.jpg",
+            "video_youtube": "dQw4w9WgXcQ",
+            "alamat": "Jl. Slamet Riyadi No. 261, Sriwedari, Laweyan, Solo",
+            "jam_buka": "09:00 - 16:30",
+            "tiket": "Rp 35.000",
+            "maps_link": "https://maps.google.com/?q=Museum+Batik+Danar+Hadi",
+            "rating": 4.5,
+            "fasilitas": [
+                "Parkir",
+                "Toilet",
+                "AC",
+                "Toko Batik",
+                "Kafe"
+            ]
+        },
+        {
+            "id": "pasar-gede",
+            "nama": "Pasar Gede Hardjonagoro",
+            "kategori": "belanja",
+            "deskripsi": "Pasar Gede adalah pasar tradisional tertua dan terbesar di Solo yang dibangun pada tahun 1930. Pasar ini terkenal dengan arsitektur kolonialnya dan menjadi pusat perdagangan berbagai produk lokal, makanan tradisional, dan oleh-oleh khas Solo.",
+            "gambar": "/static/images/wisata/pasar-gede.jpg",
+            "video_youtube": "dQw4w9WgXcQ",
+            "alamat": "Jl. Jend. Urip Sumoharjo, Sudiroprajan, Jebres, Solo",
+            "jam_buka": "06:00 - 17:00",
+            "tiket": "Gratis",
+            "maps_link": "https://maps.google.com/?q=Pasar+Gede+Solo",
+            "rating": 4.4,
+            "fasilitas": [
+                "Parkir",
+                "Toilet",
+                "ATM"
+            ]
+        },
+        {
+            "id": "taman-balekambang",
+            "nama": "Taman Balekambang",
+            "kategori": "rekreasi",
+            "deskripsi": "Taman Balekambang adalah taman kota bersejarah yang dibangun oleh KGPAA Mangkunegoro VII pada tahun 1921. Taman ini memiliki dua bangunan ikonik yaitu Partini Tuin dan Partinah Bosch yang dinamai dari kedua putri beliau.",
+            "gambar": "/static/images/wisata/balekambang.jpg",
+            "video_youtube": "dQw4w9WgXcQ",
+            "alamat": "Jl. Balekambang, Manahan, Banjarsari, Solo",
+            "jam_buka": "06:00 - 18:00",
+            "tiket": "Rp 5.000",
+            "maps_link": "https://maps.google.com/?q=Taman+Balekambang+Solo",
+            "rating": 4.3,
+            "fasilitas": [
+                "Parkir",
+                "Toilet",
+                "Taman Bermain",
+                "Danau"
+            ]
+        },
+        {
+            "id": "ngarsopuro",
+            "nama": "Jalan Ngarsopuro (Night Market)",
+            "kategori": "hiburan",
+            "deskripsi": "Ngarsopuro adalah kawasan pedestrian yang setiap Sabtu malam berubah menjadi pasar malam meriah. Pengunjung bisa menikmati berbagai kuliner khas Solo, pertunjukan seni, dan berbelanja kerajinan tangan.",
+            "gambar": "/static/images/wisata/ngarsopuro.jpg",
+            "video_youtube": "dQw4w9WgXcQ",
+            "alamat": "Jl. Diponegoro, Keprabon, Banjarsari, Solo",
+            "jam_buka": "18:00 - 23:00 (Sabtu)",
+            "tiket": "Gratis",
+            "maps_link": "https://maps.google.com/?q=Ngarsopuro+Solo",
+            "rating": 4.5,
+            "fasilitas": [
+                "Pedestrian Area",
+                "Food Courts",
+                "Live Music"
+            ]
+        },
+        {
+            "id": "kampung-batik-laweyan",
+            "nama": "Kampung Batik Laweyan",
+            "kategori": "budaya",
+            "deskripsi": "Kampung Batik Laweyan adalah kampung batik tertua di Solo yang sudah ada sejak zaman Kerajaan Pajang (abad ke-16). Di sini pengunjung bisa melihat proses pembuatan batik secara langsung dan membeli batik berkualitas tinggi.",
+            "gambar": "/static/images/wisata/laweyan.jpg",
+            "video_youtube": "dQw4w9WgXcQ",
+            "alamat": "Laweyan, Solo",
+            "jam_buka": "08:00 - 17:00",
+            "tiket": "Gratis",
+            "maps_link": "https://maps.google.com/?q=Kampung+Batik+Laweyan",
+            "rating": 4.6,
+            "fasilitas": [
+                "Parkir",
+                "Workshop Batik",
+                "Showroom"
+            ]
+        },
+        {
+            "id": "kauman",
+            "nama": "Kampung Batik Kauman",
+            "kategori": "budaya",
+            "deskripsi": "Kampung Batik Kauman adalah kampung batik yang terletak di dekat Keraton Surakarta. Kampung ini terkenal dengan batik tulis berkualitas tinggi dengan motif-motif klasik keraton. Banyak pengrajin batik generasi ke-4 dan ke-5 yang masih aktif.",
+            "gambar": "/static/images/wisata/kauman.jpg",
+            "video_youtube": "dQw4w9WgXcQ",
+            "alamat": "Kauman, Pasar Kliwon, Solo",
+            "jam_buka": "08:00 - 17:00",
+            "tiket": "Gratis",
+            "maps_link": "https://maps.google.com/?q=Kampung+Batik+Kauman+Solo",
+            "rating": 4.4,
+            "fasilitas": [
+                "Parkir",
+                "Workshop Batik",
+                "Masjid Agung"
+            ]
+        }
+    ]
+}

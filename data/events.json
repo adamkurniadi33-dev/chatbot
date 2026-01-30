@@ -1,0 +1,31 @@
+{
+    "events": [
+        {
+            "id": "solo-batik-carnival",
+            "name": "Solo Batik Carnival",
+            "date": "Juli 2024",
+            "description": "Karnaval busana batik tahunan yang menampilkan kreativitas modifikasi batik dalam kostum-kostum megah. Peserta berparade di sepanjang Jalan Slamet Riyadi.",
+            "location": "Jl. Slamet Riyadi",
+            "image": "/static/images/events/sbc.jpg",
+            "organizer": "Pemkot Surakarta"
+        },
+        {
+            "id": "sekaten",
+            "name": "Sekaten",
+            "date": "Rabiul Awal (Oktober 2024)",
+            "description": "Perayaan memperingati Maulid Nabi Muhammad SAW. Ditandai dengan keluarnya gamelan Kyai Guntur Madu dan Kyai Guntur Sari dari Keraton Surakarta.",
+            "location": "Alun-alun Utara Keraton Surakarta",
+            "image": "/static/images/events/sekaten.jpg",
+            "organizer": "Keraton Surakarta"
+        },
+        {
+            "id": "sip",
+            "name": "Solo International Performing Arts (SIPA)",
+            "date": "Agustus 2024",
+            "description": "Pagelaran seni pertunjukan internasional yang menampilkan seniman dari berbagai negara. Memadukan seni tradisional dan kontemporer dengan latar belakang Benteng Vastenburg.",
+            "location": "Benteng Vastenburg",
+            "image": "/static/images/events/sipa.jpg",
+            "organizer": "SIPA Community"
+        }
+    ]
+}

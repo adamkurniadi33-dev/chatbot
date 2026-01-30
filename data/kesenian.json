@@ -1,0 +1,163 @@
+{
+    "kesenian": [
+        {
+            "id": "batik-solo",
+            "nama": "Batik Solo",
+            "kategori": "kerajinan",
+            "deskripsi": "Batik Solo terkenal dengan warna-warna klasik seperti coklat sogan dan hitam. Motif-motif batik Solo banyak dipengaruhi oleh budaya keraton dan memiliki makna filosofis yang mendalam. Batik tulis Solo merupakan warisan budaya tak benda UNESCO.",
+            "gambar": "/static/images/kesenian/batik.jpg",
+            "video_youtube": "dQw4w9WgXcQ",
+            "sejarah": "Batik Solo memiliki sejarah panjang sejak zaman Kerajaan Mataram Islam. Motif-motif tertentu dulunya hanya boleh dipakai oleh keluarga keraton. Kampung Laweyan dan Kauman menjadi pusat produksi batik tertua di Solo.",
+            "jenis": [
+                {
+                    "nama": "Batik Parang",
+                    "deskripsi": "Motif berbentuk huruf S yang melambangkan ombak laut dan kekuatan"
+                },
+                {
+                    "nama": "Batik Kawung",
+                    "deskripsi": "Motif berbentuk bulatan yang melambangkan buah kolang-kaling"
+                },
+                {
+                    "nama": "Batik Truntum",
+                    "deskripsi": "Motif bunga kecil-kecil yang melambangkan cinta yang tumbuh kembali"
+                },
+                {
+                    "nama": "Batik Sidomukti",
+                    "deskripsi": "Motif yang melambangkan harapan kebahagiaan dan kemakmuran"
+                }
+            ],
+            "lokasi_belajar": [
+                "Kampung Batik Laweyan",
+                "Kampung Batik Kauman",
+                "Museum Batik Danar Hadi"
+            ]
+        },
+        {
+            "id": "keris",
+            "nama": "Keris Solo",
+            "kategori": "senjata_tradisional",
+            "deskripsi": "Keris adalah senjata tradisional Jawa yang memiliki nilai spiritual dan kebudayaan tinggi. Keris Solo terkenal dengan kehalusan pamornya dan dianggap sebagai salah satu yang terbaik di Nusantara. Keris juga merupakan warisan budaya tak benda UNESCO.",
+            "gambar": "/static/images/kesenian/keris.jpg",
+            "video_youtube": "dQw4w9WgXcQ",
+            "sejarah": "Keris telah ada sejak abad ke-9 Masehi dan menjadi simbol status sosial dan spiritual. Di Solo, tradisi pembuatan keris masih dilestarikan oleh para empu keris yang mewarisi ilmu turun-temurun.",
+            "jenis": [
+                {
+                    "nama": "Keris Luk (Berlekuk)",
+                    "deskripsi": "Keris dengan bilah berkelok-kelok, jumlah lekukannya selalu ganjil"
+                },
+                {
+                    "nama": "Keris Lurus",
+                    "deskripsi": "Keris dengan bilah lurus tanpa lekukan"
+                }
+            ],
+            "bagian_keris": [
+                "Bilah (mata keris)",
+                "Pamor (corak pada bilah)",
+                "Hulu (gagang)",
+                "Warangka (sarung keris)"
+            ]
+        },
+        {
+            "id": "tari-bedhaya",
+            "nama": "Tari Bedhaya Ketawang",
+            "kategori": "tari",
+            "deskripsi": "Tari Bedhaya Ketawang adalah tarian sakral dari Keraton Surakarta yang hanya ditarikan pada upacara penobatan dan peringatan kenaikan tahta raja. Tarian ini ditarikan oleh sembilan penari wanita dan dipercaya sebagai tarian ciptaan Kanjeng Ratu Kidul.",
+            "gambar": "/static/images/kesenian/bedhaya.jpg",
+            "video_youtube": "dQw4w9WgXcQ",
+            "sejarah": "Tari Bedhaya Ketawang sudah ada sejak zaman Sultan Agung Hanyokrokusumo (1613-1645) dan masih dilestarikan hingga sekarang di Keraton Surakarta. Tarian ini penuh dengan simbolisme dan makna spiritual.",
+            "karakteristik": [
+                "Ditarikan oleh 9 penari wanita",
+                "Menggunakan busana khas keraton",
+                "Diiringi gamelan dengan tembang khusus",
+                "Durasi sekitar 2-3 jam"
+            ],
+            "jadwal_pertunjukan": "Setiap tanggal 1 Sura (tahun baru Jawa) di Keraton Surakarta"
+        },
+        {
+            "id": "gamelan",
+            "nama": "Gamelan Jawa",
+            "kategori": "musik",
+            "deskripsi": "Gamelan adalah ansambel musik tradisional Jawa yang terdiri dari berbagai instrumen perkusi seperti gong, kenong, saron, dan bonang. Gamelan Solo terkenal dengan gaya yang lebih halus dan lembut dibandingkan gamelan Yogyakarta.",
+            "gambar": "/static/images/kesenian/gamelan.jpg",
+            "video_youtube": "dQw4w9WgXcQ",
+            "sejarah": "Gamelan sudah ada sejak zaman Hindu-Buddha di Jawa dan terus berkembang hingga mencapai bentuknya yang sekarang pada masa Kesultanan Mataram. Keraton Surakarta menyimpan beberapa set gamelan pusaka yang berusia ratusan tahun.",
+            "instrumen": [
+                {
+                    "nama": "Gong",
+                    "deskripsi": "Instrumen besar yang dipukul untuk menandai akhir frase musikal"
+                },
+                {
+                    "nama": "Saron",
+                    "deskripsi": "Instrumen bilah logam yang memainkan melodi utama"
+                },
+                {
+                    "nama": "Bonang",
+                    "deskripsi": "Kumpulan gong kecil yang disusun horizontal"
+                },
+                {
+                    "nama": "Kendang",
+                    "deskripsi": "Drum dua sisi yang mengatur tempo dan dinamika"
+                },
+                {
+                    "nama": "Rebab",
+                    "deskripsi": "Alat musik gesek yang memainkan melodi"
+                }
+            ]
+        },
+        {
+            "id": "wayang-kulit",
+            "nama": "Wayang Kulit",
+            "kategori": "pertunjukan",
+            "deskripsi": "Wayang kulit adalah seni pertunjukan boneka bayangan yang terbuat dari kulit kerbau. Dalang memainkan wayang sambil menceritakan kisah-kisah epik Ramayana dan Mahabharata dengan diiringi gamelan. Wayang kulit adalah warisan budaya tak benda UNESCO.",
+            "gambar": "/static/images/kesenian/wayang.jpg",
+            "video_youtube": "dQw4w9WgXcQ",
+            "sejarah": "Wayang kulit sudah ada sejak abad ke-11 dan digunakan sebagai media dakwah oleh Wali Songo. Gaya wayang Solo (Surakarta) dikenal dengan gerakan yang lebih halus dan cerita yang lebih detail.",
+            "tokoh_populer": [
+                {
+                    "nama": "Arjuna",
+                    "deskripsi": "Ksatria tampan yang sakti mandraguna"
+                },
+                {
+                    "nama": "Bima",
+                    "deskripsi": "Ksatria perkasa dengan kekuatan luar biasa"
+                },
+                {
+                    "nama": "Gatotkaca",
+                    "deskripsi": "Ksatria yang bisa terbang dengan kuku Pancanaka"
+                },
+                {
+                    "nama": "Semar",
+                    "deskripsi": "Punakawan bijaksana yang merupakan dewa menjelma manusia"
+                }
+            ],
+            "tempat_pertunjukan": [
+                "Keraton Surakarta",
+                "Pura Mangkunegaran",
+                "Taman Budaya Jawa Tengah"
+            ]
+        },
+        {
+            "id": "seni-lurik",
+            "nama": "Tenun Lurik",
+            "kategori": "kerajinan",
+            "deskripsi": "Lurik adalah kain tenun tradisional Jawa dengan corak garis-garis atau kotak-kotak. Kain lurik Solo memiliki warna-warna khas seperti biru indigo, coklat, dan hitam dengan makna filosofis tersendiri pada setiap motifnya.",
+            "gambar": "/static/images/kesenian/lurik.jpg",
+            "video_youtube": "dQw4w9WgXcQ",
+            "sejarah": "Tenun lurik sudah ada sejak zaman Majapahit dan terus dilestarikan hingga sekarang. Di Solo, sentra produksi lurik terdapat di daerah Pedan dan sekitarnya.",
+            "jenis": [
+                {
+                    "nama": "Lurik Telupat",
+                    "deskripsi": "Motif garis-garis dengan 3-4 warna"
+                },
+                {
+                    "nama": "Lurik Udan Liris",
+                    "deskripsi": "Motif yang melambangkan hujan rintik-rintik"
+                },
+                {
+                    "nama": "Lurik Tumbar Pecah",
+                    "deskripsi": "Motif kotak-kotak kecil seperti biji ketumbar"
+                }
+            ]
+        }
+    ]
+}

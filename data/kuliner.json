@@ -1,0 +1,108 @@
+{
+  "kuliner": [
+    {
+      "id": "selat-solo",
+      "nama": "Selat Solo",
+      "kategori": "makanan",
+      "deskripsi": "Salah satu makanan khas Solo yang legendaris. Selat Solo terdiri dari irisan daging sapi, kentang, wortel, dan buncis yang disajikan dengan saus kacang manis khas Solo. Hidangan ini memiliki cita rasa unik perpaduan manis dan gurih.",
+      "gambar": "/static/images/kuliner/selat-solo.jpg",
+      "video_youtube": "dQw4w9WgXcQ",
+      "alamat": "Jl. Slamet Riyadi, Solo",
+      "jam_buka": "08:00 - 21:00",
+      "harga": "Rp 25.000 - 50.000",
+      "maps_link": "https://maps.google.com/?q=Selat+Solo",
+      "rating": 4.5
+    },
+    {
+      "id": "serabi-solo",
+      "nama": "Serabi Notosuman",
+      "kategori": "makanan",
+      "deskripsi": "Serabi khas Solo yang terkenal dengan tekstur lembut dan rasa manis dari kuah kinca (gula merah cair). Serabi Notosuman menjadi ikon kuliner Solo sejak tahun 1923 dan masih mempertahankan resep tradisional.",
+      "gambar": "/static/images/kuliner/serabi.jpg",
+      "video_youtube": "dQw4w9WgXcQ",
+      "alamat": "Jl. Notosuman No. 1, Solo",
+      "jam_buka": "06:00 - 22:00",
+      "harga": "Rp 5.000 - 15.000",
+      "maps_link": "https://maps.google.com/?q=Serabi+Notosuman+Solo",
+      "rating": 4.7
+    },
+    {
+      "id": "tengkleng",
+      "nama": "Tengkleng Bu Edi",
+      "kategori": "makanan",
+      "deskripsi": "Tengkleng adalah sup tulang kambing khas Solo dengan kuah bening yang gurih dan segar. Berbeda dengan gulai, tengkleng memiliki kuah yang lebih ringan namun tetap kaya rempah. Cocok dinikmati dengan nasi hangat.",
+      "gambar": "/static/images/kuliner/tengkleng.jpg",
+      "video_youtube": "dQw4w9WgXcQ",
+      "alamat": "Jl. Teuku Umar, Solo",
+      "jam_buka": "10:00 - 21:00",
+      "harga": "Rp 20.000 - 40.000",
+      "maps_link": "https://maps.google.com/?q=Tengkleng+Bu+Edi+Solo",
+      "rating": 4.6
+    },
+    {
+      "id": "nasi-liwet",
+      "nama": "Nasi Liwet Wongso Lemu",
+      "kategori": "makanan",
+      "deskripsi": "Nasi liwet Solo adalah nasi yang dimasak dengan santan, kaldu ayam, dan daun salam hingga menghasilkan rasa gurih yang khas. Disajikan dengan lauk ayam suwir, telur, dan sambal goreng. Biasanya dinikmati pada malam hari.",
+      "gambar": "/static/images/kuliner/nasi-liwet.jpg",
+      "video_youtube": "dQw4w9WgXcQ",
+      "alamat": "Jl. Teuku Umar, Keprabon, Solo",
+      "jam_buka": "17:00 - 23:00",
+      "harga": "Rp 15.000 - 30.000",
+      "maps_link": "https://maps.google.com/?q=Nasi+Liwet+Wongso+Lemu+Solo",
+      "rating": 4.8
+    },
+    {
+      "id": "sate-buntel",
+      "nama": "Sate Buntel Pak Manto",
+      "kategori": "makanan",
+      "deskripsi": "Sate buntel adalah sate khas Solo yang terbuat dari daging kambing cincang yang dibungkus dengan lemak kambing, kemudian dipanggang. Rasanya gurih dengan tekstur yang unik. Disajikan dengan bumbu kecap dan lontong.",
+      "gambar": "/static/images/kuliner/sate-buntel.jpg",
+      "video_youtube": "dQw4w9WgXcQ",
+      "alamat": "Jl. Slamet Riyadi, Solo",
+      "jam_buka": "17:00 - 22:00",
+      "harga": "Rp 30.000 - 60.000",
+      "maps_link": "https://maps.google.com/?q=Sate+Buntel+Solo",
+      "rating": 4.5
+    },
+    {
+      "id": "wedang-ronde",
+      "nama": "Wedang Ronde",
+      "kategori": "minuman",
+      "deskripsi": "Minuman hangat tradisional khas Solo yang terbuat dari jahe, gula merah, dan bola-bola ketan berisi kacang. Sangat nikmat dinikmati saat cuaca dingin atau malam hari. Memiliki khasiat menghangatkan tubuh.",
+      "gambar": "/static/images/kuliner/wedang-ronde.jpg",
+      "video_youtube": "dQw4w9WgXcQ",
+      "alamat": "Pasar Malam Ngarsopuro, Solo",
+      "jam_buka": "18:00 - 23:00",
+      "harga": "Rp 8.000 - 15.000",
+      "maps_link": "https://maps.google.com/?q=Ngarsopuro+Solo",
+      "rating": 4.4
+    },
+    {
+      "id": "tahok",
+      "nama": "Tahok Pak Min",
+      "kategori": "makanan",
+      "deskripsi": "Tahok atau tahu sutra adalah makanan tradisional berupa tahu yang sangat lembut disajikan dengan kuah jahe manis. Rasanya manis, hangat, dan menyegarkan. Sering dijadikan sarapan atau cemilan malam.",
+      "gambar": "/static/images/kuliner/tahok.jpg",
+      "video_youtube": "dQw4w9WgXcQ",
+      "alamat": "Jl. Urip Sumoharjo, Solo",
+      "jam_buka": "06:00 - 10:00",
+      "harga": "Rp 5.000 - 10.000",
+      "maps_link": "https://maps.google.com/?q=Tahok+Solo",
+      "rating": 4.3
+    },
+    {
+      "id": "intip",
+      "nama": "Intip Goreng",
+      "kategori": "camilan",
+      "deskripsi": "Intip adalah kerak nasi yang dikeringkan dan digoreng hingga renyah. Oleh-oleh khas Solo ini memiliki rasa gurih dan renyah. Cocok sebagai camilan atau oleh-oleh untuk keluarga di rumah.",
+      "gambar": "/static/images/kuliner/intip.jpg",
+      "video_youtube": "dQw4w9WgXcQ",
+      "alamat": "Pasar Gede, Solo",
+      "jam_buka": "07:00 - 17:00",
+      "harga": "Rp 10.000 - 25.000",
+      "maps_link": "https://maps.google.com/?q=Pasar+Gede+Solo",
+      "rating": 4.2
+    }
+  ]
+}

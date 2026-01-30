@@ -1,0 +1,226 @@
+{% extends "base.html" %}
+
+{% block title %}Beranda{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="relative min-h-[80vh] flex items-center justify-center overflow-hidden">
+    <!-- Background Pattern -->
+    <div class="absolute inset-0 bg-gradient-to-br from-header-green via-header-green to-batik-brown opacity-95"></div>
+    <div class="absolute inset-0 batik-pattern opacity-10"></div>
+    
+    <!-- Floating Elements -->
+    <div class="absolute top-20 left-10 w-20 h-20 bg-primary/20 rounded-full blur-xl animate-float"></div>
+    <div class="absolute bottom-32 right-20 w-32 h-32 bg-gold-accent/20 rounded-full blur-xl animate-float-delayed"></div>
+    
+    <!-- Content -->
+    <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+        <!-- Logo Icon -->
+        <div class="mb-6 inline-flex items-center justify-center">
+            <div class="w-24 h-24 bg-primary rounded-full flex items-center justify-center shadow-2xl animate-bounce-slow">
+                <span class="material-symbols-outlined text-white text-5xl">castle</span>
+            </div>
+        </div>
+        
+        <!-- Title -->
+        <h1 class="text-4xl md:text-6xl font-bold text-white mb-4 animate-fade-in">
+            DEN MAS
+        </h1>
+        <p class="text-lg md:text-xl text-primary font-semibold mb-2">
+            Digital Encyclopedia & Network Multimedia Assistant
+        </p>
+        <p class="text-2xl md:text-3xl text-gold-accent font-bold mb-6">
+            of Surakarta
+        </p>
+        
+        <!-- Description -->
+        <p class="text-white/80 text-lg max-w-2xl mx-auto mb-8 leading-relaxed">
+            Jelajahi kekayaan budaya, kuliner legendaris, dan destinasi wisata Kota Solo 
+            melalui platform digital interaktif dengan asisten AI berbahasa Jawa.
+        </p>
+        
+        <!-- CTA Buttons -->
+        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <a href="/chat" class="group bg-primary hover:bg-primary-dark text-white px-8 py-4 rounded-full font-bold text-lg transition-all transform hover:scale-105 shadow-xl flex items-center gap-3">
+                <span class="material-symbols-outlined text-2xl group-hover:animate-wiggle">smart_toy</span>
+                <span>Chat Simbah Bot</span>
+            </a>
+            <a href="/budaya" class="group bg-white/10 hover:bg-white/20 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all backdrop-blur-sm border border-white/20 flex items-center gap-3">
+                <span class="material-symbols-outlined text-2xl">explore</span>
+                <span>Jelajah Budaya</span>
+            </a>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <span class="material-symbols-outlined text-white/50 text-3xl">keyboard_arrow_down</span>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="py-16 px-4 bg-cream">
+    <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-header-green mb-4">
+                Fitur Unggulan
+            </h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">
+                Temukan berbagai fitur menarik untuk menjelajahi kebudayaan Surakarta
+            </p>
+        </div>
+        
+        <!-- Feature Cards Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Card 1: Simbah Bot -->
+            <a href="/chat" class="feature-card group bg-white rounded-xl p-6 shadow-lg hover:shadow-2xl transition-all transform hover:-translate-y-2 border-2 border-transparent hover:border-primary">
+                <div class="w-16 h-16 bg-gradient-to-br from-primary to-header-green rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                    <span class="material-symbols-outlined text-white text-3xl">smart_toy</span>
+                </div>
+                <h3 class="text-xl font-bold text-header-green mb-2">Simbah Bot</h3>
+                <p class="text-gray-600 text-sm">
+                    Chatbot AI cerdas yang bisa menjawab pertanyaan seputar budaya Jawa dan mengajarkan bahasa Krama.
+                </p>
+                <div class="mt-4 flex items-center text-primary font-semibold text-sm group-hover:gap-2 transition-all">
+                    <span>Mulai Chat</span>
+                    <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                </div>
+            </a>
+            
+            <!-- Card 2: Budaya -->
+            <a href="/budaya" class="feature-card group bg-white rounded-xl p-6 shadow-lg hover:shadow-2xl transition-all transform hover:-translate-y-2 border-2 border-transparent hover:border-batik-brown">
+                <div class="w-16 h-16 bg-gradient-to-br from-batik-brown to-warm-beige rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                    <span class="material-symbols-outlined text-white text-3xl">temple_buddhist</span>
+                </div>
+                <h3 class="text-xl font-bold text-header-green mb-2">Budaya & Kesenian</h3>
+                <p class="text-gray-600 text-sm">
+                    Ensiklopedia lengkap tentang batik, keris, tari tradisional, dan warisan budaya Solo lainnya.
+                </p>
+                <div class="mt-4 flex items-center text-batik-brown font-semibold text-sm group-hover:gap-2 transition-all">
+                    <span>Jelajahi</span>
+                    <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                </div>
+            </a>
+            
+            <!-- Card 3: Kuliner -->
+            <a href="/kuliner" class="feature-card group bg-white rounded-xl p-6 shadow-lg hover:shadow-2xl transition-all transform hover:-translate-y-2 border-2 border-transparent hover:border-gold-accent">
+                <div class="w-16 h-16 bg-gradient-to-br from-gold-accent to-warm-beige rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                    <span class="material-symbols-outlined text-white text-3xl">restaurant</span>
+                </div>
+                <h3 class="text-xl font-bold text-header-green mb-2">Kuliner Solo</h3>
+                <p class="text-gray-600 text-sm">
+                    Panduan kuliner legendaris dari Selat Solo, Serabi, hingga Tengkleng yang menggugah selera.
+                </p>
+                <div class="mt-4 flex items-center text-gold-accent font-semibold text-sm group-hover:gap-2 transition-all">
+                    <span>Lihat Menu</span>
+                    <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                </div>
+            </a>
+            
+            <!-- Card 4: Wisata -->
+            <a href="/wisata" class="feature-card group bg-white rounded-xl p-6 shadow-lg hover:shadow-2xl transition-all transform hover:-translate-y-2 border-2 border-transparent hover:border-header-green">
+                <div class="w-16 h-16 bg-gradient-to-br from-header-green to-primary rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                    <span class="material-symbols-outlined text-white text-3xl">map</span>
+                </div>
+                <h3 class="text-xl font-bold text-header-green mb-2">Wisata Solo</h3>
+                <p class="text-gray-600 text-sm">
+                    Destinasi wisata dari Keraton Surakarta, Mangkunegaran, hingga tempat-tempat bersejarah lainnya.
+                </p>
+                <div class="mt-4 flex items-center text-header-green font-semibold text-sm group-hover:gap-2 transition-all">
+                    <span>Eksplorasi</span>
+                    <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="py-16 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <!-- Left: Image/Visual -->
+            <div class="relative">
+                <div class="aspect-video bg-gradient-to-br from-header-green to-batik-brown rounded-2xl overflow-hidden shadow-2xl">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="text-center text-white p-8">
+                            <span class="material-symbols-outlined text-6xl mb-4">account_balance</span>
+                            <p class="text-2xl font-bold">Keraton Surakarta</p>
+                            <p class="text-white/70">Pusat Kebudayaan Jawa</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Decorative Elements -->
+                <div class="absolute -bottom-4 -right-4 w-24 h-24 bg-primary/20 rounded-xl -z-10"></div>
+                <div class="absolute -top-4 -left-4 w-16 h-16 bg-gold-accent/20 rounded-xl -z-10"></div>
+            </div>
+            
+            <!-- Right: Text -->
+            <div>
+                <span class="text-primary font-semibold text-sm uppercase tracking-wider">Tentang DEN MAS</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-header-green mt-2 mb-6">
+                    Melestarikan Budaya Solo Melalui Teknologi
+                </h2>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    DEN MAS adalah platform digital inovatif yang menggabungkan kecerdasan buatan 
+                    dengan kekayaan budaya Surakarta. Dengan Simbah Bot sebagai pemandu virtual, 
+                    pengguna dapat belajar bahasa Jawa Krama, menjelajahi warisan budaya, dan 
+                    menemukan destinasi wisata serta kuliner khas Solo.
+                </p>
+                
+                <div class="space-y-4">
+                    <div class="flex items-start gap-3">
+                        <div class="w-8 h-8 bg-primary/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-header-green">Chatbot Berbahasa Jawa</h4>
+                            <p class="text-sm text-gray-600">Interaksi natural dengan bahasa Krama dan Ngoko</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="w-8 h-8 bg-primary/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-header-green">Konten Multimedia</h4>
+                            <p class="text-sm text-gray-600">Video, gambar, dan artikel interaktif</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="w-8 h-8 bg-primary/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-header-green">Panduan Wisata Digital</h4>
+                            <p class="text-sm text-gray-600">Informasi lokasi terintegrasi dengan Google Maps</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <a href="/tentang" class="inline-flex items-center gap-2 mt-8 text-primary font-semibold hover:gap-3 transition-all">
+                    <span>Pelajari Lebih Lanjut</span>
+                    <span class="material-symbols-outlined">arrow_forward</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-16 px-4 bg-gradient-to-r from-header-green to-batik-brown">
+    <div class="max-w-4xl mx-auto text-center">
+        <span class="material-symbols-outlined text-primary text-5xl mb-4">emoji_objects</span>
+        <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">
+            Siap Menjelajahi Budaya Solo?
+        </h2>
+        <p class="text-white/80 mb-8 max-w-2xl mx-auto">
+            Mulai percakapan dengan Simbah Bot dan temukan keajaiban warisan budaya Surakarta
+        </p>
+        <a href="/chat" class="inline-flex items-center gap-3 bg-primary hover:bg-primary-dark text-white px-10 py-4 rounded-full font-bold text-lg transition-all transform hover:scale-105 shadow-xl">
+            <span class="material-symbols-outlined text-2xl">chat</span>
+            <span>Mulai Ngobrol Sekarang</span>
+        </a>
+    </div>
+</section>
+{% endblock %}

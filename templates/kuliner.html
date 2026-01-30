@@ -1,0 +1,209 @@
+{% extends "base.html" %}
+
+{% block title %}Kuliner Solo{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="bg-gradient-to-r from-gold-accent to-warm-beige py-16 px-4">
+    <div class="max-w-6xl mx-auto text-center">
+        <span class="material-symbols-outlined text-white/80 text-5xl mb-4">restaurant</span>
+        <h1 class="text-3xl md:text-5xl font-bold text-white mb-4">
+            Kuliner Khas Solo
+        </h1>
+        <p class="text-white/80 max-w-2xl mx-auto text-lg">
+            Nikmati kelezatan kuliner legendaris Kota Solo,
+            dari Selat Solo hingga Nasi Liwet yang menggugah selera
+        </p>
+    </div>
+</section>
+
+<!-- Category Filter -->
+<section class="bg-white py-6 px-4 shadow-sm sticky top-16 z-40">
+    <div class="max-w-6xl mx-auto">
+        <div class="flex flex-wrap gap-2 justify-center">
+            <button onclick="filterKuliner('all')"
+                class="category-pill active px-4 py-2 rounded-full border border-gold-accent text-gold-accent font-medium transition-all"
+                data-category="all">
+                Semua
+            </button>
+            <button onclick="filterKuliner('makanan')"
+                class="category-pill px-4 py-2 rounded-full border border-gold-accent text-gold-accent font-medium transition-all"
+                data-category="makanan">
+                🍛 Makanan
+            </button>
+            <button onclick="filterKuliner('minuman')"
+                class="category-pill px-4 py-2 rounded-full border border-gold-accent text-gold-accent font-medium transition-all"
+                data-category="minuman">
+                🥤 Minuman
+            </button>
+            <button onclick="filterKuliner('camilan')"
+                class="category-pill px-4 py-2 rounded-full border border-gold-accent text-gold-accent font-medium transition-all"
+                data-category="camilan">
+                🍪 Camilan
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Content List -->
+<section class="py-12 px-4 bg-cream">
+    <div class="max-w-4xl mx-auto">
+        <div id="kuliner-list" class="space-y-6">
+            {% for item in kuliner %}
+            <article class="content-card bg-white rounded-xl overflow-hidden shadow-lg flex flex-col md:flex-row"
+                data-category="{{ item.kategori }}">
+                <!-- Image/Video Section -->
+                <div class="md:w-2/5 relative aspect-video md:aspect-auto">
+                    {% if item.video_youtube %}
+                    <div class="video-container h-full" data-video-id="{{ item.video_youtube }}"
+                        data-video-title="{{ item.nama }}">
+                        <div
+                            class="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-gold-accent to-warm-beige">
+                            <div class="text-center text-white">
+                                <span class="material-symbols-outlined text-5xl mb-2">play_circle</span>
+                                <p class="text-sm">Video</p>
+                            </div>
+                        </div>
+                    </div>
+                    {% else %}
+                    <div
+                        class="h-full min-h-[200px] flex items-center justify-center bg-gradient-to-br from-gold-accent to-warm-beige">
+                        <span class="material-symbols-outlined text-white text-5xl">restaurant</span>
+                    </div>
+                    {% endif %}
+
+                    <!-- Rating Badge -->
+                    {% if item.rating %}
+                    <div
+                        class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm text-gold-accent px-2 py-1 rounded-lg font-bold text-sm flex items-center gap-1 shadow">
+                        <span class="material-symbols-outlined text-sm"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        {{ item.rating }}
+                    </div>
+                    {% endif %}
+                </div>
+
+                <!-- Content Section -->
+                <div class="md:w-3/5 p-5 flex flex-col">
+                    <!-- Header -->
+                    <div class="flex justify-between items-start mb-2">
+                        <div>
+                            <span class="text-xs font-semibold text-gold-accent uppercase tracking-wider">
+                                {{ item.kategori }}
+                            </span>
+                            <h3 class="text-xl font-bold text-header-green">{{ item.nama }}</h3>
+                        </div>
+                        <span class="bg-primary/10 text-primary text-sm font-semibold px-3 py-1 rounded-full">
+                            {{ item.harga }}
+                        </span>
+                    </div>
+
+                    <!-- Description -->
+                    <p class="text-gray-600 text-sm mb-4 flex-grow">{{ item.deskripsi }}</p>
+
+                    <!-- Info Row -->
+                    <div class="grid grid-cols-2 gap-3 mb-4 text-sm">
+                        <div class="flex items-center gap-2 text-gray-500">
+                            <span class="material-symbols-outlined text-lg text-gold-accent">location_on</span>
+                            <span class="truncate">{{ item.alamat }}</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-gray-500">
+                            <span class="material-symbols-outlined text-lg text-gold-accent">schedule</span>
+                            <span>{{ item.jam_buka }}</span>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="flex gap-2">
+                        <a href="{{ item.maps_link }}" target="_blank" rel="noopener"
+                            class="flex-1 bg-header-green text-white py-2 rounded-lg font-semibold hover:bg-opacity-90 transition-opacity flex items-center justify-center gap-2">
+                            <span class="material-symbols-outlined text-lg">map</span>
+                            <span>Lihat di Maps</span>
+                        </a>
+                        <button onclick="shareKuliner('{{ item.nama }}', '{{ item.alamat }}')"
+                            class="p-2 border border-gray-200 rounded-lg hover:bg-gray-50 transition-colors">
+                            <span class="material-symbols-outlined text-gray-500">share</span>
+                        </button>
+                    </div>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+
+        <!-- Empty State -->
+        <div id="empty-state" class="hidden text-center py-16">
+            <span class="material-symbols-outlined text-gray-300 text-6xl mb-4">search_off</span>
+            <h3 class="text-xl font-semibold text-gray-500 mb-2">Tidak ada hasil</h3>
+            <p class="text-gray-400">Coba pilih kategori lain</p>
+        </div>
+    </div>
+</section>
+
+<!-- Recommendation Section -->
+<section class="py-12 px-4 bg-white">
+    <div class="max-w-4xl mx-auto">
+        <div class="bg-gradient-to-r from-header-green to-primary rounded-2xl p-8 text-center text-white">
+            <span class="material-symbols-outlined text-4xl mb-3">lightbulb</span>
+            <h2 class="text-2xl font-bold mb-2">Butuh Rekomendasi?</h2>
+            <p class="text-white/80 mb-6">
+                Tanyakan pada Simbah Bot untuk rekomendasi kuliner sesuai selera Anda
+            </p>
+            <a href="/chat"
+                class="inline-flex items-center gap-2 bg-white text-header-green px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors">
+                <span class="material-symbols-outlined">smart_toy</span>
+                <span>Chat Simbah Bot</span>
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+    function filterKuliner(category) {
+        const items = document.querySelectorAll('#kuliner-list .content-card');
+        const pills = document.querySelectorAll('.category-pill');
+        const emptyState = document.getElementById('empty-state');
+        let visibleCount = 0;
+
+        // Update active pill
+        pills.forEach(pill => {
+            if (pill.dataset.category === category) {
+                pill.classList.add('active');
+            } else {
+                pill.classList.remove('active');
+            }
+        });
+
+        // Filter items
+        items.forEach(item => {
+            const itemCategory = item.dataset.category;
+
+            if (category === 'all' || itemCategory === category) {
+                item.style.display = '';
+                item.classList.add('animate-fade-in');
+                visibleCount++;
+            } else {
+                item.style.display = 'none';
+            }
+        });
+
+        // Show/hide empty state
+        emptyState.classList.toggle('hidden', visibleCount > 0);
+    }
+
+    function shareKuliner(nama, alamat) {
+        const text = `🍜 ${nama}\n📍 ${alamat}\n\nDitemukan di DEN MAS - Pemandu Wisata Digital Solo`;
+
+        if (navigator.share) {
+            navigator.share({
+                title: nama,
+                text: text,
+                url: window.location.href
+            });
+        } else {
+            DENMAS.copyToClipboard(text);
+        }
+    }
+</script>
+{% endblock %}
